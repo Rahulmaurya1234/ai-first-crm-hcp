@@ -1,0 +1,11 @@
+# Backend secrets
+backend/.env
+
+# Python virtual environment
+backend/venv/
+
+# Frontend dependencies
+frontend/node_modules/
+
+# OS junk
+.DS_Store

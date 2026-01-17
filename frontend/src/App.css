@@ -1,0 +1,205 @@
+/* ===============================
+   GLOBAL THEME VARIABLES
+================================ */
+:root {
+  --primary: #2563eb;        /* Blue */
+  --primary-dark: #1e40af;
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #dc2626;
+
+  --bg-main: #f1f5f9;
+  --bg-card: #ffffff;
+
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+
+  --border-light: #e2e8f0;
+  --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   BASE RESET
+================================ */
+* {
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+  color: var(--text-main);
+}
+
+/* ===============================
+   APP LAYOUT
+================================ */
+.app-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 24px;
+  color: var(--primary-dark);
+  letter-spacing: 0.3px;
+}
+
+/* ===============================
+   GRID LAYOUT
+================================ */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===============================
+   CARD COMPONENT
+================================ */
+.card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+/* ===============================
+   INPUTS & FORMS
+================================ */
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border-light);
+  outline: none;
+  background: #f8fafc;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+  background: white;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+button {
+  margin-top: 12px;
+  width: 100%;
+  background: linear-gradient(
+    135deg,
+    var(--primary),
+    var(--primary-dark)
+  );
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.4px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.35);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* ===============================
+   SUMMARY SECTION
+================================ */
+.card p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: var(--text-main);
+}
+
+.card p strong {
+  color: var(--text-muted);
+}
+
+/* ===============================
+   HR LINE
+================================ */
+hr {
+  border: none;
+  border-top: 1px solid var(--border-light);
+  margin: 16px 0;
+}
+
+/* ===============================
+   SENTIMENT BADGE (OPTIONAL CSS)
+================================ */
+.sentiment {
+  display: inline-block;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 999px;
+  color: white;
+}
+
+.sentiment.positive {
+  background: var(--success);
+}
+
+.sentiment.neutral {
+  background: var(--warning);
+}
+
+.sentiment.negative {
+  background: var(--danger);
+}
+
+/* ===============================
+   FOOTER / HELP TEXT (OPTIONAL)
+================================ */
+.muted {
+  font-size: 12px;
+  color: var(--text-muted);
+}
